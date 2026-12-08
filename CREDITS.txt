@@ -1,0 +1,35 @@
+UUEPBS + Locomotion Layer（非官方改版）
+======================================
+
+本包是基于 XTGMods 的 UUEPBS 2.7.1 的个人修改版，不是原作者的官方发布。
+
+原版 / Original:
+  UUEPBS - Universal Unreal Engine Player Body Sliders
+  by XTGMods
+  https://www.nexusmods.com/phantombladezero/mods/622
+  源码 / 发布页：https://github.com/XTGMods/UUEPBS/releases
+  （原版 README 见本目录 README-original.md）
+
+本改版的改动（Locomotion 状态层）由使用者自行添加，未经原作者背书。
+转载/分发时请：
+  1. 明确标注「基于 UUEPBS 2.7.1 的改版」，不要冒充官方版本；
+  2. 保留 README-original.md、本文件、LICENSE-Dear-ImGui.txt；
+  3. 附上 CHANGES.md 与 source-changes.diff，方便原作者与用户核对改动。
+
+第三方代码:
+  Dear ImGui (MIT) - 版权与许可全文见 LICENSE-Dear-ImGui.txt。
+  UUEPBS 静态链接 Dear ImGui，因此分发 DLL 时必须保留该许可文本。
+
+问题定位致谢:
+  ranaragua（soul ver.R 的作者）
+  「身体比例被放大 2 倍」的根因（多具共享同一骨架的网格各自被套了一次缩放）由他主动指出来，
+  并给出了「只改主网格体的 pose」这个做法。本版的 OnlyMainMesh 就是按这个思路实现的。
+  思路来源：ranaragua，特此致谢。
+
+测试环境:
+  《影之刃零》(PBZ / Phantom Blade Zero, Unreal Engine 5.7)
+  UE4SS v3.0.1 Beta
+
+免责声明:
+  仅用于单机/离线游戏。请勿用于带反作弊或联机要素的游戏。
+  修改骨骼姿态可能影响物理/布娃娃表现，使用风险自负。

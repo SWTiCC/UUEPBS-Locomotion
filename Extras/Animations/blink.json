@@ -1,0 +1,19 @@
+{
+  "format": "UUEPBS animation",
+  "version": 1,
+  "name": "blink",
+  "enabled": true,
+  "tracks": [
+    {
+      "bones": ["FACIAL_L_EyelidUpperA", "FACIAL_R_EyelidUpperA"],
+      "children": "chain",
+      "loop": true,
+      "enabled": true,
+      "nodes": [
+        {"type": "delay", "mode": "random", "wait": 2, "min": 2, "max": 6},
+        {"type": "move", "duration": 0.08, "ease": "out", "scale": [0.98, 1, 1], "rotate": [-32, 0, 0], "move": [0, 0, 0]},
+        {"type": "move", "duration": 0.16, "ease": "in", "scale": [1, 1, 1], "rotate": [0, 0, 0], "move": [0, 0, 0]}
+      ]
+    }
+  ]
+}

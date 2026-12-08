@@ -1,0 +1,34 @@
+# 构建产物
+.build/
+.deps/
+build/
+*.obj
+*.lib
+*.pdb
+*.ilk
+*.exp
+
+# 编译好的 DLL 不进仓库（走 Releases / Nexus 发布包）
+UUEPBS/native/*.dll
+
+# 运行时文件（游戏里跑起来才会生成）
+UUEPBS/native/bridge_in.txt
+UUEPBS/native/bridge_out.txt
+UUEPBS/native/skeleton_cache.txt
+UUEPBS/native/UUEPBS.log
+UUEPBS/Scripts/GameProfiles/UnknownGame.json
+
+# 发布包、备份与用户数据
+*.zip
+*.7z
+*.baiduyun.*
+backups/
+UUEPBS Presets/
+UUEPBS Skins/
+
+# 编辑器 / 系统杂物
+.vs/
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini

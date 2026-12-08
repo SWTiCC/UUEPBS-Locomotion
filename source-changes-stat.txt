@@ -1,0 +1,25 @@
+ CMakeLists.txt            |    4 +
+ src/core/anim.cpp         |  778 ++++++++++++++++++
+ src/core/anim.hpp         |  138 ++++
+ src/core/bridge.cpp       |   14 +
+ src/core/bridge.hpp       |   14 +-
+ src/core/face_names.cpp   |  301 +++++++
+ src/core/face_names.hpp   |   42 +
+ src/core/presets.cpp      |  516 +++++++++---
+ src/core/presets.hpp      |   26 +-
+ src/core/registry.cpp     |  558 ++++++++++++-
+ src/core/registry.hpp     |   96 ++-
+ src/core/sculpt.cpp       |  515 +++++++++++-
+ src/core/sculpt.hpp       |   48 ++
+ src/dllmain.cpp           |  277 ++++++-
+ src/ui/fonts.cpp          |   67 ++
+ src/ui/fonts.hpp          |   15 +
+ src/ui/i18n.cpp           |  382 +++++++++
+ src/ui/i18n.hpp           |   25 +
+ src/ui/panel_view.cpp     | 1924 ++++++++++++++++++++++++++++++++++++++++-----
+ src/ui/panel_view.hpp     |   67 ++
+ src/ui/skin.cpp           |    7 +
+ src/win/slider_window.cpp |   34 +-
+ tests/test_anim.cpp       |  193 +++++
+ tests/test_ground.cpp     |  231 ++++++
+ 24 files changed, 5925 insertions(+), 347 deletions(-)
