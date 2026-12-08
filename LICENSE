@@ -19,17 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-说明 / Note
-
-本仓库是 XTGMods 的 UUEPBS 2.7.1 的**非官方改版**，上面的 MIT 许可覆盖本改版新增与修改的部分；
-原版 UUEPBS 的版权归 XTGMods 所有，本仓库不代表原作者，也不包含原作者的授权声明。
-
-This repository is an **unofficial fork** of UUEPBS 2.7.1 by XTGMods (Nexus Mods).
-The MIT license above covers the changes made in this fork; the upstream project
-remains copyright of its author. This repository is not endorsed by the original author.
-
-第三方 / Third party:
-- Dear ImGui (MIT) — 许可全文见 LICENSE-Dear-ImGui.txt。

@@ -315,6 +315,7 @@ cmake --build build --config Release
 ## 署名与许可
 
 - 原版 **UUEPBS** © **XTGMods**（Nexus Mods）。本改版是个人修改，请勿以官方版本名义发布；建议转载时注明「基于 UUEPBS 2.7.1 的改版」并附上本 README、`CHANGES.md` 与 `source-changes.diff`。
+- 本仓库新增与修改的代码以 **MIT** 发布（见 `LICENSE`）；来源、授权范围与转载要求的完整说明见 [`NOTICE.md`](NOTICE.md)。
 - 内置 **Dear ImGui**（MIT），版权与许可全文见 `LICENSE-Dear-ImGui.txt`，需随分发保留。
 - 本改版不包含 UE4SS 代码，运行依赖游戏已安装的 UE4SS。
 - 使用风险自负：修改骨骼姿态可能影响布娃娃/物理表现，联机游戏请勿使用。
